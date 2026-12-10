@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel explorer - Travely</title>
+</head>
+<body>
+      <h1>Explore Kerala</h1>
+
+    <h2>Beautiful Destinations</h2>
+
+    <!-- First Responsive Image -->
+    <picture>
+        <source media="(max-width: 600px)"
+                srcset="assets/kerala-nature.jpg">
+        <source media="(min-width: 601px)"
+                srcset="assets/kerala-nature.jpg">
+
+        <img src="assets/kerala-nature.jpg"
+             alt="Beautiful green hills and tea plantations in Munnar" width="600px">
+    </picture>
+
+    <!-- Second Responsive Image -->
+    <img
+        src="assets/alleppey.jpg"
+        srcset="assets/alleppey.jpg 480w,
+                assets/alleppey.jpg 1000w"
+        sizes="(max-width: 600px) 100vw,
+               50vw"
+        alt="Beautiful houseboats floating in Alleppey backwaters" width="600px">
+
+    <h2>Travel Audio</h2>
+
+    <audio controls>
+        <source src="assets/" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <h2>Travel Video</h2>
+
+    <video width="600px" controls>
+        <source src="assets/travel.mp4" type="video/mp4">
+
+        <track src="caption.vtt"
+               kind="subtitles"
+               srclang="en"
+               label="English"
+               default>
+
+        Your browser does not support video.
+    </video>
+
+</body>
+</html>
